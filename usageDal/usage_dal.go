@@ -8,6 +8,6 @@ import (
 
 func GetWebBuffer() uint32 {
 	webBuffer := config.AppConfig.SourceWebBuffer
-	log.Printf("Retrieved Web Buffer: %d", webBuffer)
+	log.Printf("Retrieved Web Buffers value from config: %d", webBuffer)
 	return webBuffer
 }
